@@ -1,6 +1,15 @@
 
 # Penguins Karma Bot
 
+> [!WARNING]
+> **This repository has been archived and moved.**
+>
+> Development for **PenguinsKarmaBot** has merged into [**the-picchi-clanker-bot**](https://github.com/the-penguins-club/the-picchi-clanker-bot), our unified open-source Telegram group management bot.
+>
+> - **New issues & feature requests:** Please open them in [`the-picchi-clanker-bot/issues`](https://github.com/the-penguins-club/the-picchi-clanker-bot/issues).
+> - **Legacy codebase:** Preserved under the `legacy/PenguinsKarmaBot-*` branches in the new repository for reference while karma tracking is rewritten into the new modular architecture.
+
+
 A Telegram bot for tracking karma in group chats, built with Python and the python-telegram-bot library. Created for [Penguins Network](https://t.me/The_penguinsClub).
 
 ## Features
